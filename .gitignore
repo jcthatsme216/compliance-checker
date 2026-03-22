@@ -1,0 +1,29 @@
+# Python
+backend/venv/
+backend/__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Environment variables — contains API keys and email credentials, never commit
+backend/.env
+.env
+
+# ChromaDB vector store — auto-regenerated from PDFs at startup
+data/chroma/
+
+# SQLite ticket database — local runtime data
+data/tickets.db
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# macOS
+.DS_Store
+
+# Logs
+/tmp/finra-*.log
+*.log
